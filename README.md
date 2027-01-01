@@ -28,8 +28,8 @@ contact with real players at 3am, not just pass a demo.
 | **[Breakneck Hosting™](https://breakneckhosting.com)** | Game server hosting: custom storefront, Stripe and PayPal billing with the full invoice → suspend → reactivate lifecycle, and automatic AMP instance provisioning. |
 | **[ServerPanelHub](https://serverpanelhub.com)** | Multi-game server management: live player tracking, bans, in-game economy and shop, alert watchers, role-based permissions and an automatic mod installer/updater. |
 | **[The Lost Claim™](https://thelostclaim.com)** | Our own co-op gold mining and earthmoving game (Unreal Engine 5), in closed playtest. |
-| **[S4OM](https://github.com/itschaoticdev/s4om)** | Online multiplayer for The Sims 4 — rooms, relay, self-updating mod and launcher. GPL-3.0. |
-| **[CDMP](https://github.com/itschaoticdev/cdmp)** | Co-op multiplayer for Crimson Desert on PC — native mod, relay rooms, voice, auto-updates. GPL-3.0. |
+| **[S4OM](https://s4om.gg)** | Online multiplayer for The Sims 4 — rooms, relay, self-updating mod and launcher. GPL-3.0. |
+| **[CDMP](https://cdmp.breakneckhosting.com)** | Co-op multiplayer for Crimson Desert on PC — native mod, relay rooms, voice, auto-updates. GPL-3.0. |
 | **Discord bot fleet** | Bots running around the clock for our communities: tickets, verification, release and patch posts, live player counts and in-game shop commands. |
 | **Game server mods** | DayZ (Enforce Script), 7 Days to Die (C#/Harmony, XPath modlets) and FiveM (Lua on Qbox) for the servers we host. |
 
